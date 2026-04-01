@@ -475,7 +475,7 @@ docker exec -it cacti_db mysql -u root -prootpass
 ## Author
 
 Md. Qudrat-E-Alahi Majumder
-Linux | Networking | Docker
+
 
 
 
